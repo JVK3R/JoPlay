@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/JVK3R/JoPlay/releases/latest"><img src="https://img.shields.io/github/v/release/JVK3R/JoPlay?style=for-the-badge&label=Download&color=e5322d" alt="Download the newest release"></a>
   <a href="https://github.com/JVK3R/JoPlay/releases"><img src="https://img.shields.io/github/downloads/JVK3R/JoPlay/total?style=for-the-badge&label=Downloads&color=2b3240" alt="Total downloads"></a>
-  <a href="https://ko-fi.com/jvk3r"><img src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support JoPlay on Ko-fi"></a>
+  <a href="https://jobees.org/#support"><img src="https://img.shields.io/badge/Support-Crypto-FF1E27?style=for-the-badge" alt="Support JoPlay with crypto"></a>
   <a href="https://discord.gg/w5dtAMBVgZ"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
 </p>
 
@@ -41,8 +41,8 @@
 </p>
 
 > [!TIP]
-> **JoPlay is free and made by one person.** If you enjoy it, [support it on Ko-fi](https://ko-fi.com/jvk3r)
-> or [with crypto](#support-joplay). Donations keep the servers running and the updates coming.
+> **JoPlay is free and made by one developer.** No ads, nothing locked, and it'll stay that way. If you enjoy it,
+> [a donation](#support-joplay) keeps the work going.
 
 ## What it is
 
@@ -232,19 +232,19 @@ JoPlay sends anonymous usage counts so we can see how many people use it and fix
 
 ## Support JoPlay
 
-JoPlay is free, and it's made by one person. Donations pay for what keeps it running: the servers behind the updates and the built-in films, and the time each release takes. Nothing in the app is locked or held back. A donation is a thank-you, never a requirement, and it backs all of JVK3R's projects.
+JoPlay is free and made by one developer. No ads, nothing locked, and it'll stay that way. If you enjoy it, a donation keeps the work going. Donations back all of JVK3R's projects: Jobee'sLair, JoPlay, JoUI and the homebrew tools.
 
-<p align="center">
-  <a href="https://ko-fi.com/jvk3r"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support JoPlay on Ko-fi" height="40"></a>
-</p>
+| Send | Network | Address |
+| --- | --- | --- |
+| **USDT or USDC** | Solana only | `6iWHFuvmBgZtUsyF3GmrF2Ng4tAPnBaEJkD8tr7Hm3cX` |
+| **Bitcoin** | Bitcoin only | `3PeEqA8UTvCuLwR1K5NKP8k11dFAh14rqM` |
 
-| How | Where |
-| --- | --- |
-| **Ko-fi** | [ko-fi.com/jvk3r](https://ko-fi.com/jvk3r): card, Apple Pay or Google Pay, once or monthly |
-| **Bitcoin** | `3PeEqA8UTvCuLwR1K5NKP8k11dFAh14rqM` |
-| **USDC on Solana** | `6iWHFuvmBgZtUsyF3GmrF2Ng4tAPnBaEJkD8tr7Hm3cX` |
+**How to send:** from Binance, Bybit, OKX or any exchange, withdraw USDT and pick the **Solana (SOL)** network. In Brazil, buy USDT with Pix first. In Europe most apps only offer USDC now, so send USDC the same way.
 
-Supporters are thanked by name on [jobees.org/#support](https://jobees.org/#support) (a private gift stays private) and get the Supporter role on [Discord](https://discord.gg/w5dtAMBVgZ). Gave in crypto? Open a ticket there with the transaction link.
+> [!WARNING]
+> **Send only on the network named.** Coins sent on any other network can't be recovered.
+
+Copy buttons and QR codes are on [jobees.org/#support](https://jobees.org/#support). For the Supporter role, open a **Supporter Role (crypto)** ticket on [Discord](https://discord.gg/w5dtAMBVgZ) with the transaction link.
 
 ## Credits
 
