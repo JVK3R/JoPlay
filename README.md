@@ -14,7 +14,7 @@
   <a href="https://github.com/JVK3R/JoPlay/releases/latest"><img src="https://img.shields.io/github/v/release/JVK3R/JoPlay?style=for-the-badge&label=Download&color=e5322d" alt="Download the newest release"></a>
   <a href="https://github.com/JVK3R/JoPlay/releases"><img src="https://img.shields.io/github/downloads/JVK3R/JoPlay/total?style=for-the-badge&label=Downloads&color=2b3240" alt="Total downloads"></a>
   <a href="https://jobees.org/#support"><img src="https://img.shields.io/badge/Support-Crypto-FF1E27?style=for-the-badge" alt="Support JoPlay with crypto"></a>
-  <a href="https://discord.gg/jobees"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <a href="https://discord.gg/w5dtAMBVgZ"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 > [!IMPORTANT]
 > **All official communications are here on Discord or Twitter:**
-> [Discord](https://discord.gg/jobees) · [Twitter / X (@jvk3r_)](https://x.com/jvk3r_)
+> [Discord](https://discord.gg/w5dtAMBVgZ) · [Twitter / X (@jvk3r_)](https://x.com/jvk3r_)
 
 > [!WARNING]
 > **JoPlay comes with no content and links to none.** It plays what the add-ons you choose point to.
@@ -203,7 +203,7 @@ A **VPN** sends your internet traffic through another company's servers first. Y
 - **Nothing to watch?** JoPlay plays what your add-ons find. Check **Settings > Add-ons**.
 - **The phone page won't open?** Your phone and PS4 aren't on the same Wi-Fi. Guest Wi-Fi often keeps them apart. Use **Add by link** instead.
 - **It stutters?** Pick a stream marked **Plays smoothly**.
-- **Something went wrong?** Use **Settings > Report a problem**, then tell us about it on the [Discord](https://discord.gg/jobees).
+- **Something went wrong?** Use **Settings > Report a problem**, then tell us about it on the [Discord](https://discord.gg/w5dtAMBVgZ).
 - Made and tested on a PS4 on firmware 11.00 with GoldHEN.
 
 <details>
@@ -244,7 +244,7 @@ JoPlay is free and made by one developer. No ads, nothing locked, and it'll stay
 > [!WARNING]
 > **Send only on the network named.** Coins sent on any other network can't be recovered.
 
-Copy buttons and QR codes are on [jobees.org/#support](https://jobees.org/#support). For the Supporter role, open a **Supporter Role (crypto)** ticket on [Discord](https://discord.gg/jobees) with the transaction link.
+Copy buttons and QR codes are on [jobees.org/#support](https://jobees.org/#support). For the Supporter role, open a **Supporter Role (crypto)** ticket on [Discord](https://discord.gg/w5dtAMBVgZ) with the transaction link.
 
 ## Credits
 
