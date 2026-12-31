@@ -51,9 +51,9 @@ JoPlay is an app for jailbroken PS4s. It looks and feels like a streaming app: y
 - **Home, Discover, Library and Search,** plus **See all** to open any row as a full grid.
 - **Live TV** from add-ons that have channels: on Home, and in Discover next to Movies and Series.
 - **You pick the stream, or JoPlay does.** Play shows you the list, or picks the one that plays best and tries the next if it doesn't start. It's in **Settings > When you press Play**.
-- **Hardware decoding:** H.264 and HEVC in 1080p, 10-bit too, use the PS4's own video decoder.
+- **Hardware decoding:** JoPlay can use the PS4's own video decoder. It's on by default, and **Settings > Hardware decoding** turns it off.
 - **Subtitles** (the film's own and your add-ons'), **sound tracks**, **chapters**, **speed** and **picture shape**. The subtitles that match your file come first. Blu-ray and DVD picture subtitles show as the disc draws them. Arabic, Persian, Urdu and Hebrew read right to left, and Greek, Hindi, Bengali, Tamil, Thai, Chinese, Japanese and Korean show too.
-- **Clear voices** keeps dialogue loud and clear when a 5.1 or 7.1 film plays on two speakers.
+- **Clear voices** mixes 5.1 and 7.1 sound for two speakers with the dialogue kept up front.
 - **Skip intro and recap,** and the **next episode** can start by itself or wait for you.
 - **Profiles** for up to 5 people, each with their own sign-in, add-ons, library and settings.
 - **Comics and manga** from add-ons that give pages, in their own reader.
@@ -122,11 +122,9 @@ JoPlay shows Stremio's catalog out of the box, but it doesn't come with anything
 
 The PS4 is an older console, so JoPlay labels every stream before you pick it. It judges each one by what its name says (resolution, video type, sound), so a stream with a vague name may play heavier than its label:
 
-- **Plays smoothly:** 1080p or lower, HEVC too. Pick these.
+- **Plays smoothly:** regular 1080p or lower. Pick these.
 - **May stutter:** heavier files (Remux, 10-bit H.264, VC-1, or TrueHD and DTS-HD sound).
 - **Won't play well:** too heavy for a PS4 (4K, 60 fps, AV1). JoPlay hides these at first. Press Square on the stream list to see them anyway.
-
-HEVC plays this well because of **Settings > Hardware decoding**. Turn it off and HEVC gets a heavier label.
 
 ## Add-ons
 
