@@ -50,8 +50,13 @@ JoPlay is an app for jailbroken PS4s. It looks and feels like a streaming app: y
 
 - **Home, Discover, Library and Search,** plus **See all** to open any row as a full grid.
 - **Live TV** from add-ons that have channels: on Home, and in Discover next to Movies and Series.
-- **Subtitles** (the film's own and your add-ons'), **sound tracks** and **chapters**. Blu-ray and DVD picture subtitles show as the disc draws them; Arabic, Persian, Urdu and Hebrew read right to left; and Greek, Thai, Chinese, Japanese and Korean subtitles show too.
-- **The next episode** can start by itself, or wait for you.
+- **You pick the stream, or JoPlay does.** Play shows you the list, or picks the one that plays best and tries the next if it doesn't start. It's in **Settings > When you press Play**.
+- **Hardware decoding:** H.264 and HEVC in 1080p, 10-bit too, use the PS4's own video decoder.
+- **Subtitles** (the film's own and your add-ons'), **sound tracks**, **chapters**, **speed** and **picture shape**. The subtitles that match your file come first. Blu-ray and DVD picture subtitles show as the disc draws them. Arabic, Persian, Urdu and Hebrew read right to left, and Greek, Hindi, Bengali, Tamil, Thai, Chinese, Japanese and Korean show too.
+- **Clear voices** keeps dialogue loud and clear when a 5.1 or 7.1 film plays on two speakers.
+- **Skip intro and recap,** and the **next episode** can start by itself or wait for you.
+- **Profiles** for up to 5 people, each with their own sign-in, add-ons, library and settings.
+- **Comics and manga** from add-ons that give pages, in their own reader.
 - **In English or Arabic.** JoPlay starts in your PS4's language; Settings, Language changes it.
 - **Easy updates:** JoPlay tells you when a new version is out and downloads it for you, then shows the three steps to install it.
 
@@ -110,16 +115,18 @@ JoPlay shows Stremio's catalog out of the box, but it doesn't come with anything
 | **Left / Right** | Move around | Back or ahead 10 seconds |
 | **X** | Open, choose | Pause, play |
 | **O** | Go back | Leave the film |
-| **Triangle** | See all, more choices | Subtitles, sound and more |
+| **Down or Triangle** | Triangle: see all, more choices | Subtitles, sound, speed, picture, episodes, streams |
 | **Square** | Sort, remove | |
 
 ### Will it play smoothly?
 
 The PS4 is an older console, so JoPlay labels every stream before you pick it. It judges each one by what its name says (resolution, video type, sound), so a stream with a vague name may play heavier than its label:
 
-- **Plays smoothly:** regular 1080p or lower. Pick these.
-- **May stutter:** heavier files (HEVC, 10-bit, Remux, or TrueHD and DTS-HD sound).
-- **Won't play well:** too heavy for a PS4 (4K, HEVC 10-bit, 60 fps, AV1). JoPlay hides these at first. Press Square on the stream list to see them anyway.
+- **Plays smoothly:** 1080p or lower, HEVC too. Pick these.
+- **May stutter:** heavier files (Remux, 10-bit H.264, VC-1, or TrueHD and DTS-HD sound).
+- **Won't play well:** too heavy for a PS4 (4K, 60 fps, AV1). JoPlay hides these at first. Press Square on the stream list to see them anyway.
+
+HEVC plays this well because of **Settings > Hardware decoding**. Turn it off and HEVC gets a heavier label.
 
 ## Add-ons
 
@@ -137,7 +144,7 @@ JoPlay works with the same add-ons as Stremio. You add one with its **link**, a 
 1. Go to **Settings > Add-ons > Add from your phone**.
 2. Scan the code on the TV with your phone's camera.
 3. Paste the add-on's link on the page that opens on your phone, and send it.
-4. Check the add-on's name on the PS4 and press **X**.
+4. Check the add-on's name on the PS4 and press **X**. The page stays open, so you can paste another.
 
 Your phone and PS4 have to be on the same Wi-Fi. If the page won't open, use **Add by link** in the same menu to type the link on the PS4 instead.
 
@@ -228,6 +235,11 @@ JoPlay sends anonymous usage counts so we can see how many people use it and fix
 
 **Never** what you watch, your add-ons, your accounts or your address. Turn it off any time in **Settings > Usage counts**.
 
+Two other things go out while you watch, and neither goes to us:
+
+- When an episode's file has no chapters, JoPlay asks [IntroDB](https://introdb.app) where the intro is. It sends the show's IMDb number, the season and the episode, nothing else.
+- Your subtitle add-ons get the file's name and a short code made from the file, so they can find subtitles that fit. Stremio does the same.
+
 **Report a problem** in Settings sends JoPlay's log to us. Before it leaves your PS4, everything personal is taken out: titles, add-ons, links, keys, accounts and addresses. If JoPlay crashes, it sends that log once by itself, cleaned the same way (only while usage counts are on).
 
 ## Support JoPlay
@@ -250,6 +262,6 @@ Copy buttons and QR codes are on [jobees.org/#support](https://jobees.org/#suppo
 
 JoPlay is made by JVK3R on JoUI, our own engine. Closed source.
 
-It uses FFmpeg (LGPL 2.1), libwebp, lwIP, Mbed TLS, Monocypher, BLAKE2, stb, Mozilla's list of trusted certificates and the Exo 2 font. Open Movies are Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, CC BY 3.0. Full licences, FFmpeg's source and the files to relink JoPlay are covered in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+It uses FFmpeg (LGPL 2.1), libwebp, lwIP, Mbed TLS, Monocypher, BLAKE2, stb, musl, Mozilla's list of trusted certificates and the Exo 2 and Noto fonts. Intro times come from [IntroDB](https://introdb.app). Open Movies are Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, CC BY 3.0. Full licences, FFmpeg's source and the files to relink JoPlay are covered in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 JoPlay is an independent app, not affiliated with or endorsed by Stremio, Mullvad or Sony. PS4 is a trademark of Sony Interactive Entertainment.
