@@ -51,7 +51,7 @@ JoPlay is an app for jailbroken PS4s. It looks and feels like a streaming app: y
 - **Home, Discover, Library and Search,** plus **See all** to open any row as a full grid.
 - **Live TV** from add-ons that have channels: on Home, and in Discover next to Movies and Series.
 - **You pick the stream, or JoPlay does.** Play shows you the list, or picks the one that plays best and tries the next if it doesn't start. It's in **Settings > When you press Play**.
-- **Hardware decoding:** JoPlay can use the PS4's own video decoder. It's on by default, and **Settings > Hardware decoding** turns it off.
+- **Hardware decoding (experimental):** JoPlay can use the PS4's own video decoder. It's off by default because it closes JoPlay on some PS4s. **Settings > Hardware decoding** turns it on.
 - **Subtitles** (the film's own and your add-ons'), **sound tracks**, **chapters**, **speed** and **picture shape**. The subtitles that match your file come first. Blu-ray and DVD picture subtitles show as the disc draws them. Arabic, Persian, Urdu and Hebrew read right to left, and Greek, Hindi, Bengali, Tamil, Thai, Chinese, Japanese and Korean show too.
 - **Clear voices** mixes 5.1 and 7.1 sound for two speakers with the dialogue kept up front.
 - **Skip intro and recap,** and the **next episode** can start by itself or wait for you.
